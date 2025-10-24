@@ -29,7 +29,7 @@ const useChatbot = () => {
         },
         {
           headers: {
-            // Authorization: `Bearer add token value here`,
+            Authorization: `Bearer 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`,
             "Content-Type": "application/json",
           },
         }
